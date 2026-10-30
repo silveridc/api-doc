@@ -1,0 +1,28 @@
+{
+    "name": "zhaoyj/think-apidoc",
+    "description": "基于注释的 ThinkPHP API 文档扩展，内置 React + Semi Design 调试界面，无需在项目里复制代码",
+    "type": "library",
+    "license": "Apache-2.0",
+    "keywords": ["thinkphp", "apidoc", "api-doc", "api-docs"],
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "topthink/framework": "^6.0 || ^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "zhaoyj\\apidoc\\": "src/"
+        }
+    },
+    "extra": {
+        "think": {
+            "services": [
+                "zhaoyj\\apidoc\\Service"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
