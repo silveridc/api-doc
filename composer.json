@@ -1,5 +1,5 @@
 {
-    "name": "zhaoyj/think-apidoc",
+    "name": "silveridc/api-doc",
     "description": "基于注释的 ThinkPHP API 文档扩展，内置 React + Semi Design 调试界面，无需在项目里复制代码",
     "type": "library",
     "license": "Apache-2.0",
